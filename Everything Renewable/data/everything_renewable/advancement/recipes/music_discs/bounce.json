@@ -1,0 +1,32 @@
+{
+	"parent": "minecraft:recipes/root",
+	"rewards": {
+		"recipes": [
+			"everything_renewable:music_discs/bounce"
+		]
+	},
+	"criteria": {
+		"has_the_result": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:music_disc_bounce"
+					}
+				]
+			}
+		},
+		"has_the_recipe": {
+			"trigger": "minecraft:recipe_unlocked",
+			"conditions": {
+				"recipe": "everything_renewable:music_discs/bounce"
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_the_result",
+			"has_the_recipe"
+		]
+	]
+}

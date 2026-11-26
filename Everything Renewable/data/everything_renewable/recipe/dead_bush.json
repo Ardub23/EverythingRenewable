@@ -6,7 +6,10 @@
 	"ingredient": [
 		"minecraft:lilac",
 		"minecraft:peony",
-		"minecraft:rose_bush"
+		"minecraft:rose_bush",
+		"minecraft:bush",
+		"minecraft:firefly_bush",
+		"minecraft:red_shrub"
 	],
 	"result": {
 		"id": "minecraft:dead_bush"

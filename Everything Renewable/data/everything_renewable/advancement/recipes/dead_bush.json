@@ -36,6 +36,36 @@
 				]
 			}
 		},
+		"has_bush": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:bush"
+					}
+				]
+			}
+		},
+		"has_firefly_bush": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:firefly_bush"
+					}
+				]
+			}
+		},
+		"has_red_shrub": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:red_shrub"
+					}
+				]
+			}
+		},
 		"has_the_result": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
@@ -58,6 +88,9 @@
 			"has_lilac",
 			"has_peony",
 			"has_rose_bush",
+			"has_bush",
+			"has_firefly_bush",
+			"has_red_shrub",
 			"has_the_result",
 			"has_the_recipe"
 		]
