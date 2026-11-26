@@ -29,7 +29,7 @@
 		"has_the_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:enchanted_golden_apple"
+				"recipes": "everything_renewable:enchanted_golden_apple"
 			}
 		}
 	},

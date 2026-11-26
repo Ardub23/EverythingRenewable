@@ -50,13 +50,13 @@
 		"has_the_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:copper_ore"
+				"recipes": "everything_renewable:copper_ore"
 			}
 		},
 		"has_the_deepslate_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:deepslate_copper_ore"
+				"recipes": "everything_renewable:deepslate_copper_ore"
 			}
 		}
 	},

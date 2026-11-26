@@ -40,13 +40,13 @@
 		"has_the_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:iron_ore"
+				"recipes": "everything_renewable:iron_ore"
 			}
 		},
 		"has_the_deepslate_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:deepslate_iron_ore"
+				"recipes": "everything_renewable:deepslate_iron_ore"
 			}
 		}
 	},

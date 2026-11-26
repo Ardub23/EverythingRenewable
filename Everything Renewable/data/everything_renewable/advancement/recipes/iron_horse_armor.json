@@ -39,7 +39,7 @@
 		"has_the_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:iron_horse_armor"
+				"recipes": "everything_renewable:iron_horse_armor"
 			}
 		}
 	},

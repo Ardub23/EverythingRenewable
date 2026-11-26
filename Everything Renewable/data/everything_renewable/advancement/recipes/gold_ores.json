@@ -51,19 +51,19 @@
 		"has_the_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:gold_ore"
+				"recipes": "everything_renewable:gold_ore"
 			}
 		},
 		"has_the_deepslate_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:deepslate_gold_ore"
+				"recipes": "everything_renewable:deepslate_gold_ore"
 			}
 		},
 		"has_the_nether_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:nether_gold_ore"
+				"recipes": "everything_renewable:nether_gold_ore"
 			}
 		}
 	},

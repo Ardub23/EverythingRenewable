@@ -10,7 +10,7 @@
 		"craft": {
 			"trigger": "minecraft:recipe_crafted",
 			"conditions": {
-				"recipe_id": "everything_renewable:music_discs/strad"
+				"recipes": "everything_renewable:music_discs/strad"
 			}
 		}
 	},

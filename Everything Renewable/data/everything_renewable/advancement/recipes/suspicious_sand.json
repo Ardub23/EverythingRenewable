@@ -19,7 +19,7 @@
 		"has_the_recipe": {
 			"trigger": "minecraft:recipe_unlocked",
 			"conditions": {
-				"recipe": "everything_renewable:suspicious_sand"
+				"recipes": "everything_renewable:suspicious_sand"
 			}
 		}
 	},
