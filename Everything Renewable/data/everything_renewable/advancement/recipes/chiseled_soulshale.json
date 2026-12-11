@@ -1,0 +1,32 @@
+{
+	"parent": "minecraft:recipes/root",
+	"rewards": {
+		"recipes": [
+			"everything_renewable:chiseled_soulshale"
+		]
+	},
+	"criteria": {
+		"has_the_result": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:chiseled_soulshale"
+					}
+				]
+			}
+		},
+		"has_the_recipe": {
+			"trigger": "minecraft:recipe_unlocked",
+			"conditions": {
+				"recipes": "everything_renewable:chiseled_soulshale"
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_the_result",
+			"has_the_recipe"
+		]
+	]
+}

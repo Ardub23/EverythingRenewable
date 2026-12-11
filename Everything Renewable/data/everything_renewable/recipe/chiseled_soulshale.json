@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "building",
+	"pattern": [
+		"###",
+		"#-#",
+		"###"
+	],
+	"key": {
+		"-": "minecraft:chiseled_soulshale",
+		"#": [
+			"minecraft:soul_soil",
+			"minecraft:soul_sand"
+		]
+	},
+	"result": {
+		"id": "minecraft:chiseled_soulshale",
+		"count": 2
+	},
+	"group": "ore"
+}
